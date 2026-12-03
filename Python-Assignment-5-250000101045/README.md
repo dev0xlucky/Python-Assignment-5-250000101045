@@ -1,13 +1,8 @@
 # Python Programming Assignment 5
 
-**Student:** Lakshya Chauhan  
-**Roll Number:** 250000101045  
-**University:** Veer Madho Singh Bhandari Uttarakhand Technical University  
-**Year:** 2nd Year  
-**Section:** A  
-**Branch:** Not specified
 
-This folder contains 50 beginner-level Python programs. Each question is saved separately as `Q01.py` through `Q50.py`.
+
+This folder contains 50  Python programs. Each question is saved separately as `Q01.py` through `Q50.py`.
 
 Run a program using:
 
